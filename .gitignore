@@ -6,7 +6,7 @@ __pycache__/
 # Donnees, modeles et rapports generes (reproductibles par les scripts) 
 data/ 
 models/ 
-reports/ 
+
   
 # Stockage local de MLflow 
 mlflow.db 
